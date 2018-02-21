@@ -1,0 +1,1 @@
+Este es el primero de los desarrollos, los cuáles se detallan acá: https://github.com/SideMasterGM/GNet/wiki/Desarrollos
