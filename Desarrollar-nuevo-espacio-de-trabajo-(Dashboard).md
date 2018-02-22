@@ -1,6 +1,3 @@
-# GNet (Monitorización y control de red)
-Web System of Network Management, Servers and Firewalls under GNU/Linux. 
-
 ## Desarrollar nuevo espacio
 
 Las formas básicas para desarrollar un nuevo espacio de trabajo en el software, a nivel de programación, es de la siguiente manera: 
