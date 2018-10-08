@@ -9,10 +9,13 @@ Se usará el DPA (Debian Package Archive) disponible en https://deb.sury.org/ , 
 `$ sudo apt update`
 
 A continuación se consultan los paquetes disponibles en este DPA
+
 `$ sudo apt-cache search php7.2`
 
 Para finalizar se instalan los paquetes necesarios: 
+
 `$ sudo apt install php7.2 php7.2-common php7.2-cli php7.2-fpm php7.2-mysql php7.2-xml php7.2-curl php7.2-mbstring php7.2-zip`
 
 Para comprobar que está instalado PHP 7.2 se ejecuta: 
+
 `$ php -v`
