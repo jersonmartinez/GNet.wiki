@@ -16,7 +16,7 @@ A continuación se consultan los paquetes disponibles en este DPA
 
 Para finalizar se instalan los paquetes necesarios: 
 
-`$ sudo apt install php7.2 php7.2-common php7.2-cli php7.2-fpm php7.2-mysql php7.2-xml php7.2-curl php7.2-mbstring php7.2-zip`
+`$ sudo apt-get install -y php7.2-{common,cli,fpm,mysql,xml,curl,mbstring,zip,xls,xmlrpc,sqlite3,recode,imap,mcrypt,mbstring,gd,intl,pspell}`
 
 Para comprobar que está instalado PHP 7.2 se ejecuta: 
 
