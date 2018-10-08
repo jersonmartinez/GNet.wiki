@@ -1,3 +1,5 @@
+**Instalación de PHP en su versión 7.2**
+
 Se usará el DPA (Debian Package Archive) disponible en https://deb.sury.org/ , ya que la versión oficial no se encuentra tan actualizada.
 
 `$ sudo apt install apt-transport-https lsb-release ca-certificates`
@@ -19,3 +21,7 @@ Para finalizar se instalan los paquetes necesarios:
 Para comprobar que está instalado PHP 7.2 se ejecuta: 
 
 `$ php -v`
+
+**Extensiones de Apache**
+
+`apt-get -y install php7.2 libapache2-mod-php7.2`
